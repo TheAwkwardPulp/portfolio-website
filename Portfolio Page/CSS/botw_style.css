@@ -3,64 +3,12 @@ Author: Daylan Jewell
 Project: BotW Map Page CSS Styling
 */
 
-
-/*Guide Selection -- SCRAPPED*/
-/*.sections{
-    font-family: 'Hylia Serif Beta';
-    margin: 20px;
-    text-align: center;
-}
-    .sections div{
-        border: solid 2px #aaaaaa;
-        border-radius: 15px;
-        display: inline-block;
-        position: relative;
-        align-content: center;
-        text-align: center;
-        padding:20px;
-        margin: 10px;
-    }
-        .sections div a{
-            color: #ffffff;
-            border: solid 2px #ffffff;
-            border-radius: 15px;
-            background-color: #000000d0;
-            text-decoration: solid;
-            position: absolute bottom;
-            padding: 20px 50px;
-        }
-            .sections div a:hover{
-                background-color: #000000;
-            }
-
-        .early{
-            background-image: url(../images/Kakariko-Village-Breath-of-the-Wild.png);
-            background-size: cover;
-            height: 300px;
-            width: 410px;
-        }
-
-        .mid{
-            background-image: url(../images/mid_game.jpg);
-            background-size: cover;
-            height: 300px;
-            width: 410px;
-        }
-
-        .end{
-            background-image: url(../images/Hyrule-Castle-at-Sunset-Breath-of-the-Wild.jpg);
-            background-size: cover;
-            height: 300px;
-            width: 410px;
-        }*/
-
 .map{
-    text-align: center;
-    padding: 15px 0px;
+    text-align: center; 
     color: #ffffff;
 }
     .map div{
-        padding: 50px 200px;
+        padding: 1vh 15vw;
     }
     
         .map h1{
@@ -68,13 +16,13 @@ Project: BotW Map Page CSS Styling
             border-radius: 15px;
             background-color: #000000;
             text-decoration: solid;
-            padding: 15px;
+            padding: 1vh 2vw;
         }
 
         .map h3{
             background-color: #000000d0;
             border-radius: 15px;
-            padding: 15px;
+            padding: 1vh 2vw;
             font-family:'Trebuchet MS', 
             'Lucida Sans Unicode', 'Lucida Grande', 
             'Lucida Sans', Arial, sans-serif;
@@ -92,33 +40,19 @@ Project: BotW Map Page CSS Styling
                     text-decoration: underline;
                 }
         .map embed{
-        width: 1250px;
-        height: 700px;
+        width: 90vw;
+        height: 90vh;
+        border-radius: 15px;
+        margin: 5vh 0vw;
     }
 
-/*Universal Guide List -- SCRAPPED*/
-/*.guide_list{
-    background-image: url(../images/hyrule_background.jpg);
-    background-size: cover;
-    position: relative;
-    text-align: center;
-}
-    .guide_list ul{
-        position: absolute;
-        padding: 20px;
-        font-size: 24;
-        align-items: center;
-        text-align: center;
-    }
-        .guide_list ul li{
-            display: block;
-            margin: 15px;
+    /*Smaller Screen Adaptation*/
+    @media (max-width: 846px){
+            .map h1{
+                font-size: 1.5rem;
+            }
+
+            .map h3{
+                font-size: 0.8rem;
+            }
         }
-            .guide_list ul li a{
-                color:#ffffff;
-                padding: 15px;
-                border: solid 2px #ffffff;
-                background-color: #000000d0;
-                border-radius: 15px;
-                text-decoration: solid;
-            }*/
